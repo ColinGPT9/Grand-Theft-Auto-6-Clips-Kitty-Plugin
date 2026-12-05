@@ -6,7 +6,7 @@ The Clips Kitty SDK and its game-events scaffold are MIT-licensed by
 ColinGPT9. See TEMPLATE-LICENSE.txt for the scaffold's license notice.
 The SDK is a host-provided dependency and is not vendored here.
 
-Clips Kitty's main application is a separate AGPL-3.0-or-later work. This
+Clips Kitty's main application is a separate Apache-2.0 work. This
 plugin does not redistribute application internals. Changes made to the
 main application retain that application's licensing.
 
