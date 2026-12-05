@@ -149,7 +149,7 @@ version.
 
 The plugin's code is [MIT](LICENSE). It is built on the MIT-licensed Clips Kitty
 SDK; the scaffold notice is kept in [TEMPLATE-LICENSE.txt](TEMPLATE-LICENSE.txt).
-Clips Kitty itself is a separate AGPL-3.0 project. See [NOTICE](NOTICE) and the
+Clips Kitty itself is a separate Apache-2.0 project. See [NOTICE](NOTICE) and the
 [licence inventory](docs/license-audit.md).
 
 This is an unofficial plugin, not affiliated with or endorsed by Rockstar Games
