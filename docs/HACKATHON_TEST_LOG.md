@@ -1,6 +1,6 @@
 # Hackathon verification record
 
-Current detector source is frozen 0.5.2 at `6ab55bd`. This documentation update does
+Current detector source is frozen 0.5.2 at `c0f61ad`. This documentation update does
 not alter that implementation, its version, the installed pin or its immutable
 package. The original 0.4.1 checkout and outputs remain preserved.
 

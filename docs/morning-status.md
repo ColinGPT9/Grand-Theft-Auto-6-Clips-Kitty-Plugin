@@ -1,7 +1,7 @@
 # Release verification — 2026-10-25
 
 Published release: [plugin v0.2.0](https://github.com/ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin/tree/v0.2.0),
-commit `0ce46132e7d8b8b34950f9c46953a4ee80448302`.
+commit `f05899e0683c6cf5a3e6d91dadbb0cb599b84f62`.
 The [Awesome Clips Kitty listing](https://github.com/ColinGPT9/awesome-clips-kitty/blob/main/registry/pipelines/colingpt9/gta-vi-highlights.yaml)
 is merged and its generated README/index rebuilt successfully.
 No Microsoft Store packaging, upload,

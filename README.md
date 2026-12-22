@@ -25,7 +25,7 @@ desktop app that makes vertical clips from stream VODs.
 > writing**. Under **From GitHub or another Git host**, enter:
 >
 > - **Repository:** `https://github.com/ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin`
-> - **Commit (all 40 characters):** `20fa9e761c4343f0cf023f211ae7f4e8ac689f53`
+> - **Commit (all 40 characters):** `ec0f26f2a138f5880afb5b142d41002227bbe61a`
 >
 > Click **Look at it before installing**, then **Install**.
 

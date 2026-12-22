@@ -7,7 +7,7 @@ a standalone MIT SDK pipeline.
 
 Clips Kitty, its MIT SDK, acquisition, transcription, models, rendering,
 captions, history, publishing, marketplace and account infrastructure are
-reused foundations. The initial plugin baseline is commit `4200ade`,
+reused foundations. The initial plugin baseline is commit `1e5f683`,
 version 0.1.0, with 147 tests. Host Twitch support merged in clips-studio #182;
 publishing/Discord integration merged in #186. Tested host baseline:
 `5b87c6a7da509e3f34a8dfbefc031258107e439a`.

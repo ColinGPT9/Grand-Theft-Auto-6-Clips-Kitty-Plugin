@@ -35,7 +35,7 @@ control reproduced its original seven outputs byte for byte.
 | Hosted Eklipse GTA V | 17 | 77s |Provider-reported clip durations 49-166s; no exported-media alignment claim.|
 | Clips Kitty ordinary Gaming | 50 | 22.95s |Configured count ceiling was reached.|
 | GTA 0.4.1 | 7 | 19.84s |Frozen baseline; matched-host control reproduced the same outputs.|
-| GTA 0.5.2 at `6ab55bd` | 28 | 14.08s |Selected durations 10-22.96s; approximately 8.9 minutes for the actual app run.|
+| GTA 0.5.2 at `c0f61ad` | 28 | 14.08s |Selected durations 10-22.96s; approximately 8.9 minutes for the actual app run.|
 
 All 57 original app baseline outputs and all 28 candidate outputs contained audio
 and fully decoded. Rendered media includes the host's approximately 0.4 second
