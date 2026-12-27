@@ -10,7 +10,7 @@ captions, history, publishing, marketplace and account infrastructure are
 reused foundations. The initial plugin baseline is commit `1e5f683`,
 version 0.1.0, with 147 tests. Host Twitch support merged in clips-studio #182;
 publishing/Discord integration merged in #186. Tested host baseline:
-`5b87c6a7da509e3f34a8dfbefc031258107e439a`.
+`aa5a00e32ccc8afdf2cd49d2c00d8107638f45a6`.
 Do not represent the whole application as new plugin work.
 
 ## Work in this continuation
